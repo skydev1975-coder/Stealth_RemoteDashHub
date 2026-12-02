@@ -91,7 +91,7 @@ Defaults work for most setups. Override them with environment variables:
 | `OPENRGB_HOST` | `127.0.0.1` | Where the OpenRGB SDK server runs |
 | `OPENRGB_PORT` | `6742` | OpenRGB SDK server port |
 | `LHM_URL` | `http://localhost:8085/data.json` | LibreHardwareMonitor web server |
-| `UPDATE_REPO` | `skydev1975-coder/Stealth_RDH` | `user/repo` on GitHub. Only used when you click **Check for updates**; it reads the latest release and installs nothing. |
+| `UPDATE_REPO` | `skydev1975-coder/Stealth_RDH` | `user/repo` on GitHub. Only used when you click **Check for updates**; it reads the latest release and installs nothing. Tag each release like `v1.0.10` (the `APP_VERSION` at the top of `Stealth_RDH.py`). |
 | `SECRET_KEY` | random each start | Flask secret key |
 
 PowerShell example: `$env:PORT = 8080; python Stealth_RDH.py`
