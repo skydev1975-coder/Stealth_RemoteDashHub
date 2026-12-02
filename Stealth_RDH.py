@@ -2959,9 +2959,9 @@ def _tray_run_icon():
         link = 'http://%s:%d' % (_tray_lan_ip(), WEB_PORT)
         try:
             subprocess.run(['clip'], input=link.encode('ascii'), creationflags=0x08000000, timeout=5)
-            say('Copied ' + link + ' (open it on your phone).')
+            say('Copied ' + link + ' (paste it into a browser or phone).')
         except Exception:
-            say('Phone address: ' + link)
+            say('Hub address: ' + link)
     def open_log(icon=None, item=None):
         try:
             os.startfile(_tray_log_path())
@@ -2988,7 +2988,7 @@ def _tray_run_icon():
     menu = pystray.Menu(
         pystray.MenuItem('%s  v%s  (port %d)' % (TRAY_NAME, APP_VERSION, WEB_PORT), None, enabled=False),
         pystray.MenuItem('Open dashboard', open_dash, default=True),
-        pystray.MenuItem('Copy phone address', copy_link),
+        pystray.MenuItem('Copy Hub address', copy_link),
         pystray.Menu.SEPARATOR,
         pystray.MenuItem('Open log', open_log),
         pystray.MenuItem('Open app folder', open_folder),

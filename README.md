@@ -58,7 +58,7 @@ Right-click the icon for:
 | Item | What it does |
 |---|---|
 | **Open dashboard** | Opens the dashboard in your browser (also the left-click action) |
-| **Copy phone address** | Copies `http://<your-PC-IP>:5010` so you can paste it on your phone |
+| **Copy Hub address** | Copies `http://<your-PC-IP>:5010` so you can paste it on your phone |
 | **Open log** | The hub's messages, saved in `Stealth_RDH.log` next to the script |
 | **Open app folder** | Opens the folder the hub runs from |
 | **Start with Windows** | Tick it to launch the hub, hidden, every time you sign in |
