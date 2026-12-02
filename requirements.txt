@@ -1,0 +1,17 @@
+# Stealth Remote Dash Hub - Python dependencies
+# Install:  pip install -r requirements.txt
+
+flask>=3.0
+flask-socketio>=5.3
+psutil>=5.9
+requests>=2.31
+simple-websocket>=1.0   # live WebSocket connection for the dashboard (falls back to slower polling without it)
+openrgb-python>=0.3.0
+
+# Optional
+nvidia-ml-py>=12.0      # NVIDIA GPU stats (skip if you have no NVIDIA card)
+lupa>=2.0               # runs steam_games.lua; without it a built-in Python scanner is used
+
+# System tray icon (Windows only; without these the app just runs in the console window)
+pystray>=0.19; sys_platform == "win32"
+Pillow>=10.0; sys_platform == "win32"
