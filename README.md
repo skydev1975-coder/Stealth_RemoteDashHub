@@ -16,7 +16,7 @@ Ships with one theme, **Stealth Shadow** (monochrome dark), built as the base fo
 | **Steam Games** | Lists every installed Steam game (all library folders) and launches it on the PC. A Lua script does the scanning. |
 | **Hub Cast Radar** | Weather and clock, with a **Stream On/Off** switch to stop all weather traffic. |
 
-Also: drag cards to reorder, Span/Hide buttons on every card, DPI and font scaling, and a layout tuned for phones (built around a Galaxy S23) and portrait windows.
+Also: drag cards to reorder, Span/Hide buttons on every card, DPI and font scaling, and a layout tuned for phones (built around a Samsung Galaxy S23) and portrait windows.
 
 ## Arrange your dashboard
 
@@ -130,6 +130,16 @@ Stealth_RDH/
 The dashboard has **no login**. Anyone who can reach its port can change your lights and launch Steam games on your PC. Use it on a trusted home network only, and never forward the port to the internet.
 
 The page loads Tailwind CSS and Socket.IO from public CDNs, so the browser needs internet access for it to look right.
+
+## Support
+
+If you find Stealth Remote Dash Hub useful, you can support development:
+
+- ☕ [Buy Me a Coffee](https://buymeacoffee.com/skydev1975n)
+- 💳 [Donate by card (Square)](https://square.link/u/V0XEInQx)
+- ₿ Bitcoin: `3KTYCLkBbWiJEiszsNtQheNNH8Gmxtk2LE`
+
+Bug reports and ideas are welcome as a [GitHub issue](https://github.com/skydev1975-coder/Stealth_RDH/issues).
 
 ## Credits
 
