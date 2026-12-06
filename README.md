@@ -1,6 +1,15 @@
 # Stealth Remote Dash Hub
+### Your gaming PC's control room, in the palm of your hand.
 
-A phone-friendly web dashboard for your PC. Control OpenRGB lighting, watch LibreHardwareMonitor sensors and drive temperatures, launch Steam games, play music and check the weather, all from a browser on your phone, tablet or another computer.
+Turn your phone into a remote for your whole rig. Run one Python file on your PC, open the dashboard on your phone over Wi-Fi, and everything is one tap away:
+
+- 🎨 **RGB lighting:** change colors and brightness on every device, or black it all out
+- 🌡️ **Live hardware stats:** CPU, GPU, memory, fans and drive temperatures in real time
+- 🎮 **One-tap Steam games:** launch any installed game from the couch
+- 🎵 **Music and Spotify:** play your own files or any playlist
+- 🌤️ **Weather and clock:** at a glance
+
+No app store and nothing to install on your phone. It works in any browser, on phones, tablets and second monitors. Tip: use your browser's **Add to Home Screen** and it opens like an app.
 
 Ships with one theme, **Stealth Shadow** (monochrome dark), built as the base for more themes ([how to add one](docs/ADDING_A_THEME.md)).
 
@@ -43,8 +52,8 @@ Python packages are listed in [`requirements.txt`](requirements.txt).
 ## Quick start (Windows)
 
 ```powershell
-git clone https://github.com/skydev1975-coder/Stealth_RDH.git
-cd Stealth_RDH
+git clone https://github.com/skydev1975-coder/Stealth_RemoteDashHub.git
+cd Stealth_RemoteDashHub
 
 python -m venv venv
 venv\Scripts\activate
@@ -139,7 +148,7 @@ If you find Stealth Remote Dash Hub useful, you can support development:
 - 💳 [Donate by card (Square)](https://square.link/u/V0XEInQx)
 - ₿ Bitcoin: `3KTYCLkBbWiJEiszsNtQheNNH8Gmxtk2LE`
 
-Bug reports and ideas are welcome as a [GitHub issue](https://github.com/skydev1975-coder/Stealth_RDH/issues).
+Bug reports and ideas are welcome as a [GitHub issue](https://github.com/skydev1975-coder/Stealth_RemoteDashHub/issues).
 
 ## Credits
 
