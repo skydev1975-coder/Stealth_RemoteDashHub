@@ -13,6 +13,12 @@ No app store and nothing to install on your phone. It works in any browser, on p
 
 Ships with one theme, **Stealth Shadow** (monochrome dark), built as the base for more themes ([how to add one](docs/ADDING_A_THEME.md)).
 
+## Demo
+
+<a href="https://antiripple.github.io/apps/stealth-rdh.html"><img src="https://antiripple.github.io/assets/video/Stealth_RDH_demo.jpg" width="240" alt="Watch the 26-second demo"></a>
+
+▶ [Watch the 26-second demo](https://antiripple.github.io/assets/video/Stealth_RDH_demo.mp4)
+
 ## Features
 
 | Card | What it does |
