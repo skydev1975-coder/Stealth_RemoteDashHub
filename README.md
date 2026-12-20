@@ -23,7 +23,7 @@ Ships with one theme, **Stealth Shadow** (monochrome dark), built as the base fo
 
 | Card | What it does |
 |---|---|
-| **System Sensor** | CPU, GPU, memory and cooling readings from LibreHardwareMonitor, plus a **Storage** card showing every connected drive's letter, space used (%) and temperature. A **Sensors On/Off** switch turns monitoring off completely to save memory. Drives you plug in later appear on their own. |
+| **System Sensor** | CPU, GPU, memory and cooling readings from LibreHardwareMonitor, plus a **Storage** card showing every connected drive's letter, space used (%), temperature and live Read / Write activity (%). Tap the pencil next to a drive to rename it; names are saved on the PC in `drive_names.json`. A **Sensors On/Off** switch turns monitoring off completely to save memory. Drives you plug in later appear on their own. |
 | **openRGB Hub** | Pick a target, set a color and brightness, load OpenRGB profiles. Lists every device and zone OpenRGB detects, and lets you **name each header** (Fans, Radiator, ...). |
 | **Live Rig Monitor** | Visual rig (exhaust fan, CPU, memory, coolant tank, GPU, radiator) that glows in your current color. |
 | **Music Deck Player** | Audio player in the browser: pick files or a folder, playlist queue, seek bar, previous / rewind / play / forward / next. |
@@ -117,7 +117,7 @@ Defaults work for most setups. Override them with environment variables:
 | `OPENRGB_HOST` | `127.0.0.1` | Where the OpenRGB SDK server runs |
 | `OPENRGB_PORT` | `6742` | OpenRGB SDK server port |
 | `LHM_URL` | `http://localhost:8085/data.json` | LibreHardwareMonitor web server |
-| `UPDATE_REPO` | `skydev1975-coder/Stealth_RDH` | `user/repo` on GitHub. Only used when you click **Check for updates**; it reads the latest release and installs nothing. Tag each release like `v1.0.10` (the `APP_VERSION` at the top of `Stealth_RDH.py`). |
+| `UPDATE_REPO` | `skydev1975-coder/Stealth_RemoteDashHub` | `user/repo` on GitHub. Only used when you click **Check for updates**; it reads the latest release and installs nothing. Tag each release like `v1.0.13` (the `APP_VERSION` at the top of `Stealth_RDH.py`). |
 | `SECRET_KEY` | random each start | Flask secret key |
 
 PowerShell example: `$env:PORT = 8080; python Stealth_RDH.py`

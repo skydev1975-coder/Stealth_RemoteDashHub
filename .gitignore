@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 zone_names.json
+drive_names.json
 spotify_playlist.json
 .env
 venv/
